@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Relatório gerado (opcional: comente as linhas abaixo se quiser versionar o HTML)
+# reports/relatorio_ccpp.html
